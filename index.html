@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies App</title>
+    <!-- icons -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,700;0,900;1,100;1,200;1,300;1,400;1,600;1,700;1,800;1,900&family=Cairo:wght@200;300;400;500;600;700;800;900;1000&family=Josefin+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,700;0,6..12,800;0,6..12,900;1,6..12,500;1,6..12,600;1,6..12,700;1,6..12,800;1,6..12,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Outfit:wght@300;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300;400;500;600;700&family=Red+Hat+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,100;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300;0,400;0,500;0,700;0,800;0,900;1,300;1,500;1,700&family=Tajawal:wght@200;300;400;500;800;900&family=Varela+Round&display=swap"
+      rel="stylesheet"
+    />
+    <!-- bootstrap link -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- stylesheet link -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!--Navbar  -->
+   <header>
+        <nav id="navbar" class="navbar navbar-expand-lg py-md-3 py-1 fixed-top ">
+            <div class="container">
+                <a id="menu-icon" class="navbar-brand icon fw-semibold font-md d-flex align-items-center gap-2 pe-auto" href="#"><i class="fa-solid fa-film text-main moviesIcon"></i> Movies </a>
+                <button class="navbar-toggler border border-0 text-white barIcon pe-md-0 pe-4" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                     <i class="fa-solid fa-bars fs-2 icon"></i>
+                </button>
+                <a href="#" class="btn my-md-0 my-1 d-md-none d-block">Sign In</a>
+                <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-5 ">
+                        <li class="nav-item">
+                            <a class="nav-link active fw-medium" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#movies">Movies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#coming soon">Coming Soon</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fw-medium" href="#newsletter">Newsletter</a>
+                        </li>
+                    </ul>
+                </div>
+                <a href="#" class="btn my-md-0 my-1 d-md-block d-none">Sign In</a>
+            </div>
+        </nav>
+   </header>
+    <!-- end navbar -->
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="home">
+            <div class="container d-flex align-items-center min-vh-100 pt-5 justify-content-md-start justify-content-center">
+                <div class="home-text pt-5 mt-4">
+                    <span class="text-black fw-medium text-uppercase">Marvel Universe</span>
+                    <h2 class="display-3 fw-bold lh-base">
+                    Spider-Man<br />
+                    Far From Home
+                    </h2>
+                    <a href="#" class="btn py-2 px-4">Book Now</a>
+                </div>
+            </div>
+        
+        </section>
+        <!-- Home -->
+
+        <!-- Movies -->
+        <section id="movies" class="movies py-5">
+            <div class="container-sm">
+                <h2 class="heading fs-5 text-uppercase">Opening this Week</h2>
+                <div id="movies-container" class="movies-container row row-cols-1 row-cols-md-2 row-cols-lg-5 gy-md-4 gy-0 gx-2 py-4">
+                </div>
+            </div>
+        </section>
+        <!-- Movies -->
+
+        <!-- Coming Soon -->
+        <section id="coming soon" class="coming pt-md-5 pb-5 pt-3">
+        <div class="container-sm">
+            <h2 class="heading fs-5 text-uppercase">Coming Soon</h2>
+            <div id="coming-container" class="coming-container row row-cols-1 row-cols-md-2 row-cols-lg-5 gy-md-4 gy-0 py-4">
+            
+            </div>
+        </div>
+        </section>
+        <!-- Coming Soon -->
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="news pt-md-5 pt-2 pb-md-5 pd-4">
+            <div class="container-sm d-flex align-items-center justify-content-center flex-column">
+                <h2 class="text-center font-lg lh-base fw-semibold">
+                    Subscribe To Get <br />
+                    Newsletter
+                </h2>
+                <form class="w-50 d-flex align-items-center position-relative mt-3 mb-4 p-md-3 p-0 ">
+                    <input class="email form-control py-3 w-100" type="email" placeholder="Enter Email..." />
+                    <input type="submit" value="Subscribe" class="btn px-4 position-absolute text-uppercase fw-semibold font-sm " />
+                </form>
+            </div>
+        </section>
+        <!-- Newsletter -->
+    </main>
+    
+    <!-- footer -->
+    <footer>
+        <section class=" py-5">
+            <div class="container-sm d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+                <a href="index.html" class="logo text-decoration-none text-white fw-semibold font-md d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-film text-main moviesIcon"></i> Movies
+                </a>
+                <div class="social-icons d-flex align-items-center gap-2">
+                    <a href="#" class="rounded-circle text-center border border-4 border-dark border-opacity-50"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="rounded-circle text-center border border-4 border-dark border-opacity-50"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="rounded-circle text-center border border-4 border-dark border-opacity-50"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="rounded-circle text-center border border-4 border-dark border-opacity-50"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- copyrights -->
+        <div class="copy pt-4 text-center">
+            <p class="font-md p-0 m-0">&#169; <span class="text-main">Web Masters</span> All Right Reserved.</p>
+        </div>
+        <!-- copyrights -->
+    </footer>
+    <!-- footer -->
+     
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

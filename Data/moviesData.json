@@ -1,0 +1,148 @@
+{
+    "movies": [
+        {
+            "id": 1,
+            "title": "Venom",
+            "image": "img/m1.jpg",
+            "duration": "120min",
+            "category": "Action"
+        },
+        {
+            "id": 2,
+            "title": "Dunkerk",
+            "image": "img/m2.jpg",
+            "duration": "105min",
+            "category": "Adventure"
+        },
+        {
+            "id": 3,
+            "title": "Batman & Superman",
+            "image": "img/m3.jpg",
+            "duration": "100min",
+            "category": "Thriller"
+        },
+        {
+            "id": 4,
+            "title": "John Wick",
+            "image": "img/m4.jpg",
+            "duration": "120min",
+            "category": "Adventure"
+        },
+        {
+            "id": 5,
+            "title": "Aquaman",
+            "image": "img/m5.jpg",
+            "duration": "130min",
+            "category": "Action"
+        },
+        {
+            "id": 6,
+            "title": "Black Panther",
+            "image": "img/m6.jpg",
+            "duration": "90min",
+            "category": "Thriller"
+        },
+        {
+            "id": 7,
+            "title": "Thor",
+            "image": "img/m7.jpg",
+            "duration": "130min",
+            "category": "Action"
+        },
+        {
+            "id": 8,
+            "title": "Bumblebee",
+            "image": "img/m8.png",
+            "duration": "100min",
+            "category": "Thriller"
+        },
+        {
+            "id": 9,
+            "title": "Mortal Engines",
+            "image": "img/m9.jpg",
+            "duration": "100min",
+            "category": "Action"
+        },
+        {
+            "id": 10,
+            "title": "UnderWorld Blood Wars",
+            "image": "img/m10.jpg",
+            "duration": "100min",
+            "category": "Action"
+        }
+
+
+    ],
+    "comingSoon":[
+        {
+            "id": 1,
+            "title": "Joney English",
+            "image": "img/coming1.jpg",
+            "duration": "80min",
+            "category": "Comedy"
+        },
+        {
+            "id": 2,
+            "title": "WarCrafet",
+            "image": "img/coming2.jpg",
+            "duration": "120min",
+            "category": "Action"
+        },
+        {
+            "id": 3,
+            "title": "Rampage",
+            "image": "img/coming3.jpg",
+            "duration": "108min",
+            "category": "Adventure"
+        },
+        {
+            "id": 4,
+            "title": "Airon Lady",
+            "image": "img/coming4.jpg",
+            "duration": "120min",
+            "category": "Comedy"
+        },
+        {
+            "id": 5,
+            "title": "Justice League",
+            "image": "img/coming5.jpg",
+            "duration": "120min",
+            "category": "Adventure"
+        },
+        {
+            "id": 6,
+            "title": "Doctor Strange",
+            "image": "img/coming6.jpeg",
+            "duration": "120min",
+            "category": "Adventure"
+        },
+        {
+            "id": 7,
+            "title": "Captain Marvel",
+            "image": "img/coming7.jpg",
+            "duration": "120min",
+            "category": "Adventure"
+        },
+        {
+            "id": 8,
+            "title": "Black Widow",
+            "image": "img/coming8.jpg",
+            "duration": "90min",
+            "category": "Action"
+        },
+        {
+            "id": 9,
+            "title": "Ant Man",
+            "image": "img/coming9.jpg",
+            "duration": "110min",
+            "category": "Adventure"
+        },
+        {
+            "id": 10,
+            "title": "Guardiance Of The Galaxy",
+            "image": "img/coming10.jpg",
+            "duration": "120min",
+            "category": "Adventure"
+        }
+    ]
+}
